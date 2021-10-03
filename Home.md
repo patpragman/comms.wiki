@@ -1,4 +1,9 @@
 Welcome to the comms wiki!
+Alex Rybicki and Pat Pragman
+10/2/21
 
-# Alex Rybicki and Pat Pragman
-## 10/2/2021
+# About
+
+# General Design
+
+# API Guide
